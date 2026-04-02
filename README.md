@@ -1,0 +1,2 @@
+# XORICA_
+Mathematical exploration 
